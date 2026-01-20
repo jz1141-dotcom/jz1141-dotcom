@@ -1,4 +1,6 @@
 ## Hi there 👋
+I am Oscar Zhang. My major is 3D Digital Design.
+
 
 <!--
 **jz1141-dotcom/jz1141-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
