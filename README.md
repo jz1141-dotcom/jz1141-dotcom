@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Oscar Zhang. My major is 3D Digital Design.
+I am Jingzhi Zhang.You can call me Oscar.My major is 3D Digital Design.
 
 
 <!--
